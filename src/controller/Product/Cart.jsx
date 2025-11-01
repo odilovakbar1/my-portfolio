@@ -1,8 +1,6 @@
 
-
-import React from 'react';
 import olcha from "../../assets/olcha.png";
-import './cart.css';
+import './Cart.css';
 
 const projects = [
   {

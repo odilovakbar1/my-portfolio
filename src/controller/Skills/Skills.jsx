@@ -1,4 +1,5 @@
-import './skills.css'
+import './Skills.css'
+
 const Skills = () => {
   return (
     <div className="skills">
@@ -7,13 +8,12 @@ const Skills = () => {
         Technologies I work with to bring ideas to life and create exceptional digital experiences.
       </p>
       <div className="button">
-      <button>HTML</button>
-      <button>CSS</button>
-      <button>JAVASCRIPT</button>
-      <button>REACT.JS</button>
-      <button>NODE.JS</button>
+        <button>HTML</button>
+        <button>CSS</button>
+        <button>JAVASCRIPT</button>
+        <button>REACT.JS</button>
+        <button>NODE.JS</button>
       </div>
-
     </div>
   )
 }

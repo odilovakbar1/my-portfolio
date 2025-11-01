@@ -1,6 +1,6 @@
 
 import './Navbar.css';
-import logo from "../../assets/ak-logo_488400-381.avif";
+import logo from "../../assets/logo.avif";
 import { Link } from "react-scroll"; 
 
 const Navbar = () => {
